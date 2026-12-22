@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Kerala</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-green-800 text-white p-4 flex justify-between">
+        <h1 class="text-2xl font-bold">Explore Kerala</h1>
+
+        <div class="space-x-4">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home"
+        class="text-center text-white p-20 bg-cover bg-center"
+        style="background-image: url('https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1200')">
+
+        <h1 class="text-4xl font-bold">Welcome to Kerala</h1>
+
+        <p class="mt-4 text-lg">
+            Experience the beauty of God's Own Country.
+        </p>
+
+        <a href="#destinations"
+            class="inline-block bg-green-600 px-6 py-3 mt-6 rounded">
+            Explore Now
+        </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="p-10 text-center">
+
+        <h2 class="text-3xl font-bold text-green-800">
+            About Kerala
+        </h2>
+
+        <p class="mt-4">
+            Kerala is a beautiful state in India famous for
+            its beaches, mountains, backwaters and greenery.
+        </p>
+
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="p-10">
+
+        <h2 class="text-3xl font-bold text-center text-green-800 mb-8">
+            Popular Destinations
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <!-- Munnar -->
+            <div class="bg-white rounded shadow p-4">
+                <img src="https://www.stayvista.com/blog/wp-content/uploads/2024/07/gigin-krishnan-qHj0sGMZJF0-unsplash-2048x1252.jpg"
+                    class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Munnar</h3>
+
+                <p class="mt-2">
+                    Famous for beautiful hills and tea gardens.
+                </p>
+               
+                <a href="https://www.keralatourism.org/"
+                   class="inline-block bg-green-700 text-white px-4 py-2 mt-3 rounded">
+                   Explore
+                </a>
+              
+            </div>
+
+            <!-- Alappuzha -->
+            <div class="bg-white rounded shadow p-4">
+                <img src="https://as1.ftcdn.net/v2/jpg/02/55/10/52/1000_F_255105254_GdvAi7SjUUSsKc6Qo7PdsVww9iEyVXAc.jpg"
+                    class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Alappuzha</h3>
+
+                <p class="mt-2">
+                    Famous for beautiful backwaters and houseboats.
+                </p>
+
+                <a href="https://www.keralatourism.org/topic/alappuzha"
+                   class="inline-block bg-green-700 text-white px-4 py-2 mt-3 rounded">
+                   Explore
+                </a>
+            </div>
+
+            <!-- Wayanad -->
+            <div class="bg-white rounded shadow p-4">
+                <img src="https://as2.ftcdn.net/v2/jpg/05/49/17/43/1000_F_549174335_URjC1ght5kNg0PTA901RSzkX71ESoZdO.jpg"
+                    class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Wayanad</h3>
+
+                <p class="mt-2">
+                    Famous for forests, waterfalls and nature.
+                </p>
+
+                 <a href="https://www.keralatourism.org/destination/wayanad-district/373/"
+                   class="inline-block bg-green-700 text-white px-4 py-2 mt-3 rounded">
+                   Explore
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="p-10 text-center">
+
+        <h2 class="text-3xl font-bold text-green-800 mb-6">
+            Contact Us
+        </h2>
+
+        <form class="max-w-md mx-auto">
+
+            <input type="text" placeholder="Your Name"
+                class="w-full p-3 mb-3 border rounded">
+
+            <input type="email" placeholder="Your Email"
+                class="w-full p-3 mb-3 border rounded">
+
+            <textarea placeholder="Your Message"
+                class="w-full p-3 mb-3 border rounded"></textarea>
+
+            <button class="bg-green-700 text-white px-6 py-3 rounded">
+                Submit
+            </button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-800 text-white text-center p-5">
+
+        <p>© 2026 Explore Kerala. All Rights Reserved.</p>
+
+        <p class="mt-2">
+            Home | About | Destinations | Contact
+        </p>
+
+    </footer>
+
+</body>
+</html>
